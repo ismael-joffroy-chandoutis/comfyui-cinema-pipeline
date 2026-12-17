@@ -15,6 +15,12 @@ Alternatives to the default node-based UI. From "Krea-like webapp" to "just a te
 - **Playground mode**: Shareable UI without revealing the JSON. Config via `.env` with `NEXT_PUBLIC_VIEW_MODE=true`.
 - **Verdict**: Closest to "Fisher-Price for any workflow".
 
+### Jopa -- Forms for ComfyUI workflows
+- **URL**: https://github.com/Vovala14/Jopa
+- **Demo**: https://vovala14.github.io/Jopa/ (sample media only).
+- **What**: MIT-licensed, no-build frontend that maps exported ComfyUI API workflows to image and video forms.
+- **Deploy**: Install the optional add-on on an existing local ComfyUI server and open `/jopa/`. Rendering uses the user's own workflows and models.
+
 ### MCWW -- Minimalistic Comfy Wrapper WebUI
 - **URL**: https://github.com/light-and-ray/Minimalistic-Comfy-Wrapper-WebUI
 - **Article**: https://medium.com/@light.and.ray/the-missing-layer-for-comfyui-a-minimalist-ui-that-automatically-adapts-to-your-existing-workflows-8e9a78d6d0c8
